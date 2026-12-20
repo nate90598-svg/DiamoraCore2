@@ -1,0 +1,117 @@
+name: DiamoraCore
+version: 1.0.0
+main: net.diamora.Diamora
+api-version: '1.21'
+description: Diamora server core - custom weapons, kits, ender chest pages and more
+authors: [Diamora]
+permissions:
+  diamora.admin:
+    description: Diamora admin commands
+    default: op
+commands:
+  blockdecay:
+    description: Start/stop block decay
+    usage: /blockdecay <start|stop>
+    permission: diamora.admin
+  block:
+    description: Alias style command - /block decay <start|stop>
+    usage: /block decay <start|stop>
+    permission: diamora.admin
+  noblockzone:
+    description: Create a zone where blocks can't be placed
+    usage: /noblockzone <x y z x y z> | list | remove <n>
+    permission: diamora.admin
+  onevsoneroom:
+    description: Manage 1v1 rooms
+    usage: /onevsoneroom <create|delete|list> ...
+    permission: diamora.admin
+  markplaced:
+    description: Mark a region's blocks as destructible by the Axe of Eruption (schematic pastes)
+    usage: /markplaced <x y z x y z>
+    permission: diamora.admin
+  stats:
+    description: Show stats
+    usage: /stats [player]
+  thescoreboard:
+    description: Toggle the sidebar scoreboard
+    usage: /thescoreboard <on|off>
+  settings:
+    description: Open your settings
+    usage: /settings
+  kits:
+    description: Kit help
+    usage: /kits
+  kit:
+    description: Kits
+    usage: /kit [save|load|import]
+  permsgive:
+    description: Give a Diamora permission
+    usage: /permsgive <nick|rename> <player>
+    permission: diamora.admin
+  permsdelete:
+    description: Remove a Diamora permission
+    usage: /permsdelete <nick|rename> <player>
+    permission: diamora.admin
+  nick:
+    description: Change your name
+    usage: /nick <name|reset>
+  rename:
+    description: Rename the item in your hand
+    usage: /rename <name>
+  item:
+    description: Give custom items
+    usage: /item give <player> <item> [amount]
+    permission: diamora.admin
+  villagertraderspawn:
+    description: Spawn a stationary trader villager
+    usage: /villagertraderspawn <name>
+    permission: diamora.admin
+  edittrades:
+    description: Edit a trader's trades
+    usage: /edittrades <name>
+    permission: diamora.admin
+  noabilityzone:
+    description: Create a zone where abilities can't be used
+    usage: /noabilityzone <x y z x y z> | list | remove <n>
+    permission: diamora.admin
+  bounty:
+    description: Open a player's bounty
+    usage: /bounty <player>
+  trade:
+    description: Trade with a player
+    usage: /trade <player>
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  setspawn:
+    description: Set the spawn point
+    usage: /setspawn
+    permission: diamora.admin
+  cooldown:
+    description: Reset weapon cooldowns
+    usage: /cooldown reset <player>
+    permission: diamora.admin
+  xpdebug:
+    description: Toggle XP bottle debug logging
+    usage: /xpdebug
+    permission: diamora.admin
+  diamorarestart:
+    description: Restart the server without combat-log deaths
+    usage: /diamorarestart [seconds]
+    permission: diamora.admin
+  information:
+    description: Open the Diamora guide book
+    usage: /information
+  prefix:
+    description: Give or remove a tab list prefix
+    usage: /prefix give <player> <color> <name> | /prefix remove <player>
+    permission: diamora.admin
+  onevsoneroomsettings:
+    description: Open a 1v1 room's settings
+    aliases: [onevsonesettings]
+    usage: /onevsoneroomsettings <name>
+    permission: diamora.admin
+  nobreak:
+    description: Protect all existing blocks; only blocks placed afterwards can be broken
+    usage: /nobreak [now|off]
+    permission: diamora.admin

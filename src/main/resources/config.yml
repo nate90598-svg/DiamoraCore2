@@ -1,0 +1,26 @@
+# Diamora config
+dash-distance: 25          # blocks travelled in the burst
+dash-boost-ticks: 2          # how long the boost lasts in ticks (2 = 0.1 seconds). After that you keep your momentum and gravity takes over
+dash-lift: 0.25             # small hop when dashing from the ground so friction does not eat the dash
+restart-method: shutdown    # shutdown = /stop (host auto-restarts), spigot = spigot restart-script
+bolt-chance: 0.20
+eruption-radius: 5
+eruption-knockback: 2.2      # ~20 blocks
+block-decay-seconds: 60
+max-ender-chest-pages: 10
+upgrade-vanilla-weapons: true   # every sword gets Sharpness V + Fire Aspect II, every axe Sharpness V
+kit-save-mode: block            # block = refuse to save if banned items are carried, strip = save without them
+cooldowns:                      # seconds
+  dash_sword: 15
+  axe_of_life: 45
+  exhaustion_sword: 30
+  restriction_sword: 30
+  axe_of_eruption: 45
+combat-seconds: 60
+combat-tag-attacker: true   # true = both the attacker and the victim get tagged
+bounty-payout: true         # whoever kills a player collects the items in that player's bounty
+item-despawn-seconds: 60
+spawn-cancel-on-move: true
+nametag-offset: 0.45        # height of the floating nick above the player; tweak if it sits too high/low
+# /nick and /rename refuse names containing these (leetspeak, symbols, spacing and stretched letters are caught too)
+blocked-words: [nigger, nigga, niga, niger, neeger, nigr, nigg, faggot, fuck, shit, bitch, cunt, pussy, vagina, penis, dick, sex, whore, slut, twat, retard, tranny, chink, kike, asshole, porn]
